@@ -37,7 +37,7 @@ Properties that come with the game_state by default
 |enemy_is_invulnerable|bool|True if the enemy has invulnerability|
 |enemy_on_bomb|bool|True if the enemy is standing on the bomb|
 |enemy_obj|ValueMapObject|Object representing the enemy to use in the value map|
-|enemy_near_bomb|bool|True if the enemy is standing next to a bomb|
+|enemy_near_bomb|bool|True if the enemy is standing next (orthogonal) to a bomb|
 
 ## Tracked pickup properties
 
