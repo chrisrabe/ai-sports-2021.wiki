@@ -66,6 +66,11 @@ Properties that come with the game_state by default
 |wall_blocks|array[Entity]|Array of metal tiles that are ore, wood, metal or blast|
 |non_wall_blocks|array[ValueMapObject]|Array of non-wall-blocks like ammo, empty tiles, agents and powerup|
 
+## Special Properties
+|Property|Type|Description|
+|:----|:----|:----|
+|detonation_target|(x,y)|Coordinates that will be manually detonated in the next tick. Used in client|
+
 ## Custom data types
 ```
 Bomb {
