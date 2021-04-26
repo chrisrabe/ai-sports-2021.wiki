@@ -70,6 +70,7 @@ Properties that come with the game_state by default
 |Property|Type|Description|
 |:----|:----|:----|
 |detonation_target|(x,y)|Coordinates that will be manually detonated in the next tick. Used in client|
+|tick|number|Current tick number of the game|
 
 ## Custom data types
 ```
