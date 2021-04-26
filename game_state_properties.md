@@ -37,6 +37,7 @@ Properties that come with the game_state by default
 |enemy_is_invulnerable|bool|True if the enemy has invulnerability|
 |enemy_on_bomb|bool|True if the enemy is standing on the bomb|
 |enemy_obj|ValueMapObject|Object representing the enemy to use in the value map|
+|enemy_near_bomb|bool|True if the enemy is standing next to a bomb|
 
 ## Tracked pickup properties
 
@@ -54,6 +55,9 @@ Properties that come with the game_state by default
 |enemy_active_bombs|array[Bomb]|Array of enemy's bombs on the map|
 |all_active_bombs|array[Bomb]|Array of all active bombs in the map|
 |hazard_zones|array[(x,y)]|Array of tiles. Represents future blast areas. Includes all blast areas of enemy and player's bomb with only 2 ticks left|
+|detonation_zones|array[(x,y)]|Represents future blast areas for our bombs. Used for checking valid detonation.|
+|safe_zones|array[(x,y)]|Represents all the safe tiles from the blast zones|
+|all_hazard_zones|array[(x,y)]|Array of tiles. Represents all future blast areas - ignores who owns it.|
 
 ## Tracked map information
 
