@@ -1,5 +1,4 @@
 # Game State Properties
-***
 
 ## Abstract
 Lookup table for all game state properties, data types and description
