@@ -38,7 +38,7 @@ Properties that come with the game_state by default
 |enemy_on_bomb|bool|True if the enemy is standing on the bomb|
 |enemy_obj|ValueMapObject|Object representing the enemy to use in the value map|
 |enemy_near_bomb|bool|True if the enemy is standing next (orthogonal) to a bomb|
-|immediate_enemy_trapped|bool| True if the enemy is trapped between entites AND the player is one of those entities|
+|enemy_immediate_trapped|bool| True if the enemy is trapped between entites AND the player is one of those entities|
 
 ## Tracked pickup properties
 
