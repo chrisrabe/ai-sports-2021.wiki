@@ -47,6 +47,7 @@ Properties that come with the game_state by default
 |ammo_list|array[tuple[int,int]]|Array of (x,y) coordinates of the ammo|
 |powerup_list|array[tuple[int,int]]|Array of (x,y) coordinates of the powerup|
 |pickup_list|array[tuple[int,int]]|Array of (x,y) coordinates of the any pickable item|
+|dangerous_pickups|array[tuple[int,int]]|Array of (x,y) coordinates of any pickups that have < 2 tiles open to them|
 
 ## Tracked bomb information
 
