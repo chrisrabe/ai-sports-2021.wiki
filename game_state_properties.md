@@ -80,6 +80,7 @@ Properties that come with the game_state by default
 |detonation_target|(x,y)|Coordinates that will be manually detonated in the next tick. Used in client|
 |tick|number|Current tick number of the game|
 |tell_enemy_gtfo|bool|True if the player had been staring at the enemy for too long|
+|clear_path_to_enemy|bool|True if the player can navigate to the enemy|
 
 ## Custom data types
 ```
