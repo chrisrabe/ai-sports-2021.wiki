@@ -56,8 +56,14 @@ All game state updates done on `update` in finals_tracker.
 |detonation_zones|array[(x,y)]|Represents future blast areas for our bombs. Used for checking valid detonation.|
 |all_hazard_zones|array[(x,y)]|Array of tiles. Represents all future blast areas - ignores who owns it.|
 
-## Zoning game state updates
+## Tracked map information
 
+|Property|Type|Description|
+|:----|:----|:----|
+|wall_blocks|array[Entity]|Array of metal tiles that are metal or blast|
+|destroyable_blocks|array[Entity]|Array of wood and ore blocks|
+
+## Zoning game state updates
 
 ## Special Properties
 |Property|Type|Description|
