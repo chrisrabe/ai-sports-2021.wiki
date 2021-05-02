@@ -62,6 +62,7 @@ All game state updates done on `update` in finals_tracker.
 |:----|:----|:----|
 |wall_blocks|array[Entity]|Array of metal tiles that are metal or blast|
 |destroyable_blocks|array[Entity]|Array of wood and ore blocks|
+|blast_blocks|array[Entity]|Array of blast blocks|
 
 ## Zoning game state updates
 
