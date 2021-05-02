@@ -40,8 +40,8 @@ Properties that come with the game_state by default
 |enemy_near_bomb|bool|True if the enemy is standing next (orthogonal) to a bomb|
 |enemy_immediate_trapped|bool| True if the enemy is trapped between entites AND the player is one of those entities|
 |enemy_onestep_trapped|bool| True if the enemy will be hit by a bomb placed at player location AND enemy cannot escape in next move|
-## Tracked pickup properties
 
+## Tracked pickup properties
 |Property|Type|Description|
 |:----|:----|:----|
 |ammo_list|array[tuple[int,int]]|Array of (x,y) coordinates of the ammo|
